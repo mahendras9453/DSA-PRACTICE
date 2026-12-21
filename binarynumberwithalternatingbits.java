@@ -1,0 +1,12 @@
+// leetcode 693 binary number with alternating bits
+class Solution {
+    public boolean hasAlternatingBits(int n) {
+        String k = Integer.toBinaryString(n);
+        for(int i=1;i<k.length();i++){
+            if(k.charAt(i)==k.charAt(i-1)){
+                return false;
+            }
+        }
+        return true;
+    }
+}
